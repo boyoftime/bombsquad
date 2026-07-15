@@ -1,0 +1,18 @@
+# Creative Sandbox runtime data (local and personal).
+/CreativeSandbox/config/
+/CreativeSandbox/cache/
+/CreativeSandbox/mods/__pycache__/
+*.py[cod]
+
+# Logs and temporary files.
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+
+# Never commit a BombSquad installation or game binaries.
+/BombSquad.exe
+/ba_data/
+/*.dll
+/*.pdb
