@@ -35,17 +35,22 @@ Creative Sandbox launches BombSquad with its own isolated `config`, `mods`, and 
 
 The launcher uses Windows PowerShell only to prepare the isolated sandbox configuration. BombSquad runs the Python plugin through its own bundled Python environment.
 
+### Get the official game
+
+Download the Windows version of BombSquad from the [official Ballistica downloads page](https://www.ballistica.net/downloads). This repository distributes only the Creative Sandbox mod and does not mirror BombSquad's proprietary game binaries or assets.
+
 ## Download and install
 
 ### Recommended: ready-to-use ZIP
 
-1. Download [`BOMB SQUAD MOD PC.zip`](https://github.com/boyoftime/bombsquad/raw/refs/heads/main/BOMB%20SQUAD%20MOD%20PC.zip).
-2. Extract the ZIP.
-3. Open your BombSquad game directory—the folder containing `BombSquad.exe`.
-4. Copy both extracted items into that directory:
+1. Install or extract the official Windows game first.
+2. Download [`BOMB SQUAD MOD PC.zip`](https://github.com/boyoftime/bombsquad/raw/refs/heads/main/BOMB%20SQUAD%20MOD%20PC.zip).
+3. Extract the mod ZIP.
+4. Open your BombSquad game directory—the folder containing `BombSquad.exe`.
+5. Copy both extracted items into that directory:
    - `Launch Creative Sandbox.cmd`
    - the complete `CreativeSandbox` folder
-5. Double-click `Launch Creative Sandbox.cmd`.
+6. Double-click `Launch Creative Sandbox.cmd`.
 
 You can also use **Code → Download ZIP** on this repository. After extracting it, copy only `Launch Creative Sandbox.cmd` and the `CreativeSandbox` folder into the game directory.
 
